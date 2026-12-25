@@ -6,7 +6,7 @@
 
 A Python clone of the Chrome Dino game where the players are AI agents evolved with NEAT (NeuroEvolution of Augmenting Topologies).
 
-![A dinosaur with a line pointing at the next cacti, above the alive count, generation and game speed](Assets/screenshots/banner_1.png)
+<img src="Assets/demo.gif" width="720" alt="Fifteen dinosaurs of generation 1 jump over cacti, each with its own colored line to the next one; the alive count drops from 15 to 2">
 
 </div>
 
