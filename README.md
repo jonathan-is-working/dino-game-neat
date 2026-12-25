@@ -10,14 +10,12 @@ A Python clone of the Chrome Dino game where the players are AI agents evolved w
 
 </div>
 
-The goal is to evolve agents that jump over cacti on their own, generation after generation.
-
 ## Features
 
-- **Watch every attempt live.** Each dinosaur has its own colored box and a line to the cactus, with the number alive, generation, speed and score on screen.
-- **A brain with two senses.** Each network reads the dinosaur's height and its distance to the next cactus, then decides whether to jump.
-- **The pace picks up.** The game speed goes up every 100 points.
-- **Tune the evolution.** Population size and mutation rates live in `config.txt`.
+- **Watch every attempt live** - each dino has its own color and a line to the cactus.
+- **Two senses, one decision** - height and distance to the cactus: jump or not?
+- **The pace picks up** - the game gets faster every 100 points.
+- **Play with evolution** - change the population size and mutation rates in `config.txt`.
 
 ## Install
 
